@@ -1,7 +1,15 @@
 #stock-analysis-dashboard{
     background-image: url('../images/skyline.jpg');
-    height: 100vh;
-    padding: 30px;
+    padding-bottom: 200px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 0;
+
 }
 
 #root{
