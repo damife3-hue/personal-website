@@ -1,7 +1,7 @@
 import React from 'react'
 import { Doughnut } from 'react-chartjs-2' 
 import styled from 'styled-components'
-import { Chart as ChartJS, ArcElement, Tooltip, Legend, DatasetController } from 'chart.js'
+import { Chart as ChartJS, ArcElement, Tooltip, Legend } from 'chart.js'
 import NumberStat from './numberStat.tsx'
 import { VerticalAlignContainer, VerticalAlignContent, ThemeGreen, ThemeYellow, ThemeRed } from './stockAnalysisDashboard.ts'
 
